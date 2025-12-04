@@ -1,0 +1,36 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "cargo-objects-app",
+          "appId": "1:513965334406:android:a48ab4ae66ea815fd49607",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "cargo-objects-app",
+          "configurations": {
+            "android": "1:513965334406:android:a48ab4ae66ea815fd49607",
+            "web": "1:513965334406:web:2b4fff543ea7d838d49607"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
